@@ -273,6 +273,20 @@ describe('Orationes App Engine (app.js)', () => {
       expect(prayerBody.querySelectorAll('tr').length).toBe(2);
     });
 
+    it('should load and render Ordo Missae (Asperges) correctly', () => {
+      const { window, document } = createTestEnvironment('ordo_missae');
+
+      const prayerTitle = document.getElementById('prayerTitle');
+      const prayerFooter = document.getElementById('prayerFooter');
+      const prayerBody = document.getElementById('prayerBody');
+
+      expect(prayerTitle.textContent).toContain('Ordo Missæ');
+      expect(prayerFooter.innerHTML).toContain('Missale Romanum (1962)');
+      expect(prayerBody.querySelector('.liturgical-note')).not.toBeNull();
+      expect(prayerBody.textContent).toContain('Aspérges me');
+      expect(prayerBody.textContent).toContain('Vidi aquam');
+    });
+
     it('should toggle single-column Latin mode when language is set to none', () => {
       const { window, document } = createTestEnvironment('angelus');
 
@@ -283,6 +297,39 @@ describe('Orationes App Engine (app.js)', () => {
 
       window.changeLanguage('pt');
       expect(document.body.classList.contains('single-col')).toBe(false);
+    });
+
+    it('should render note items across full width and respect language mode', () => {
+      const { window, document } = createTestEnvironment();
+
+      window.ORATIONES_DATA.test_note = {
+        id: 'test_note',
+        title: { la: 'Test', pt: 'Teste' },
+        availableLangs: [{ code: 'pt', label: 'Português' }],
+        items: [
+          {
+            type: 'note',
+            text: { pt: 'Nota explicativa em português.' }
+          },
+          {
+            type: 'prayer',
+            text: { la: 'Orémus.', pt: 'Oremos.' }
+          }
+        ]
+      };
+
+      window.location.hash = '#test_note';
+      window.dispatchEvent(new window.HashChangeEvent('hashchange'));
+
+      const prayerBody = document.getElementById('prayerBody');
+      const noteEl = prayerBody.querySelector('.liturgical-note');
+      expect(noteEl).not.toBeNull();
+      expect(noteEl.textContent).toBe('Nota explicativa em português.');
+      expect(noteEl.closest('td').getAttribute('colspan')).toBe('2');
+
+      // In Latin-only mode without 'la' text on the note, the note row is omitted
+      window.changeLanguage('none');
+      expect(prayerBody.querySelector('.liturgical-note')).toBeNull();
     });
   });
 

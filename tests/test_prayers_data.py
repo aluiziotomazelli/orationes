@@ -70,7 +70,7 @@ class TestPrayersData(unittest.TestCase):
     def test_json_validity_and_schema(self):
         valid_types = {
             'section_header', 'psalm_title', 'rubric', 'dialogue',
-            'prayer', 'prayer_ref', 'hymn_stanza', 'oratio', 'psalm_verse'
+            'prayer', 'prayer_ref', 'hymn_stanza', 'oratio', 'psalm_verse', 'note'
         }
 
         for path in self.json_files:
@@ -114,6 +114,10 @@ class TestPrayersData(unittest.TestCase):
                     elif item['type'] == 'section_header':
                         self.assertIn('title', item, f"{filename} section_header at [{idx}] missing 'title'")
                         self.assertIn('la', item['title'], f"{filename} section_header at [{idx}].title missing 'la'")
+                    elif item['type'] == 'note':
+                        self.assertIn('text', item, f"{filename} note at [{idx}] missing 'text'")
+                        self.assertIsInstance(item['text'], dict, f"{filename} note at [{idx}].text must be a dict")
+                        self.assertTrue(len(item['text']) > 0, f"{filename} note at [{idx}].text cannot be empty")
 
     def test_html_tag_balance(self):
         for path in self.json_files:

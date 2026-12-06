@@ -188,6 +188,17 @@
             <td class="col-vern">${numSpan}${item.text[currentLang] || ''}</td>
           </tr>
         `;
+      } else if (item.type === 'note') {
+        const noteText = isSingle ? (item.text.la || '') : (item.text[currentLang] || item.text.la || '');
+        if (noteText) {
+          html += `
+            <tr>
+              <td colspan="${isSingle ? 1 : 2}" class="liturgical-note-cell">
+                <div class="liturgical-note">${noteText}</div>
+              </td>
+            </tr>
+          `;
+        }
       }
     }
 
