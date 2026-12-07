@@ -70,6 +70,14 @@ O encontro de Nossa Senhora com Jesus flagelado, carregando sua cruz para o Calv
 Seguia-o uma grande multidão de povo e de mulheres, que batiam no peito e o lamentavam.
 E Jesus, voltando-se para elas, disse: Filhas de Jerusalém, não choreis sobre mim, mas chorai sobre vós mesmas e sobre vossos filhos.
 
+*Recita-se por sete vezes nas contas menores...*
+Meu Jesus, ouvi os nossos rogos,
+Pelas lágrimas de Vossa Mãe Santíssima.
+
+*Recita-se na conta maior*
+Vede, ó Jesus, que são as lágrimas d'Aquela que mais Vos amou na Terra,
+E que mais Vos ama no Céu.
+
 ## Quinta Dor
 A crucifixação e morte de seu Divino Filho
 
@@ -136,7 +144,7 @@ Virgem Santíssima e Mãe das Dores, nós Vos pedimos que junteis os Vossos rogo
 
 ## Jaculatórias Finais
 
-Por Vossa mansidão Divina, ó Jesus Manietado, salvao o mundo do erro que o ameaça,
+Por Vossa mansidão Divina, ó Jesus Manietado, salvai o mundo do erro que o ameaça,
 
 Ó Virgem Dolorosíssima, as Vossas lágrimas derrubaram o império infernal.
 
