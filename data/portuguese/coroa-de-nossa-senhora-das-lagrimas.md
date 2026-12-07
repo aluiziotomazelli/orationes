@@ -20,13 +20,13 @@ E Simeão os abençoou, e disse a Maria, sua Mãe:
 Eis que este Menino está posto para ruína e ressurreição de muitos em Israel, e para ser um sinal de contradição:
 E uma espada transpassará a tua própria alma, a fim de que sejam revelados os pensamentos de muitos corações.
 
-*Recita-se por sete vezes nas contas menores...*
-Meu Jesus, ouvi os nossos rogos,
-Pelas lágrimas de Vossa Mãe Santíssima.
-
 *Recita-se na conta maior*
 Vede, ó Jesus, que são as lágrimas d'Aquela que mais Vos amou na Terra,
 E que mais Vos ama no Céu.
+
+*Recita-se por sete vezes nas contas menores...*
+Meu Jesus, ouvi os nossos rogos,
+Pelas lágrimas de Vossa Mãe Santíssima.
 
 ## Segunda Dor
 A fuga da Sagrada Família para o Egito.
@@ -35,13 +35,13 @@ A fuga da Sagrada Família para o Egito.
 Eis que um Anjo do Senhor apareceu em sonhos a José, dizendo: Levanta-te, toma o Menino e sua Mãe, e foge para o Egito, e fica lá até que eu te avise; porque Herodes há de procurar o Menino para o matar.
 E José, levantando-se, tomou de noite o Menino e sua Mãe, e retirou-se para o Egito.
 
-*Recita-se por sete vezes nas contas menores...*
-Meu Jesus, ouvi os nossos rogos,
-Pelas lágrimas de Vossa Mãe Santíssima.
-
 *Recita-se na conta maior*
 Vede, ó Jesus, que são as lágrimas d'Aquela que mais Vos amou na Terra,
 E que mais Vos ama no Céu.
+
+*Recita-se por sete vezes nas contas menores...*
+Meu Jesus, ouvi os nossos rogos,
+Pelas lágrimas de Vossa Mãe Santíssima.
 
 ## Terceira Dor
 Nossa Senhora, após a Páscoa, perde o seu Divino Filho por três dias.
@@ -54,13 +54,13 @@ E aconteceu que, depois de três dias, encontraram-no no Templo, sentado no meio
 E todos os que o ouviam ficavam admirados com a sua sabedoria e as suas respostas.
 E, vendo-o, ficaram admirados. E sua Mãe lhe disse: Filho, por que procedeste assim conosco? Eis que teu pai e eu, cheios de aflição, te procurávamos.
 
-*Recita-se por sete vezes nas contas menores...*
-Meu Jesus, ouvi os nossos rogos,
-Pelas lágrimas de Vossa Mãe Santíssima.
-
 *Recita-se na conta maior*
 Vede, ó Jesus, que são as lágrimas d'Aquela que mais Vos amou na Terra,
 E que mais Vos ama no Céu.
+
+*Recita-se por sete vezes nas contas menores...*
+Meu Jesus, ouvi os nossos rogos,
+Pelas lágrimas de Vossa Mãe Santíssima.
 
 ## Quarta Dor
 O encontro de Nossa Senhora com Jesus flagelado, carregando sua cruz para o Calvário.
@@ -69,13 +69,13 @@ O encontro de Nossa Senhora com Jesus flagelado, carregando sua cruz para o Calv
 Seguia-o uma grande multidão de povo e de mulheres, que batiam no peito e o lamentavam.
 E Jesus, voltando-se para elas, disse: Filhas de Jerusalém, não choreis sobre mim, mas chorai sobre vós mesmas e sobre vossos filhos.
 
-*Recita-se por sete vezes nas contas menores...*
-Meu Jesus, ouvi os nossos rogos,
-Pelas lágrimas de Vossa Mãe Santíssima.
-
 *Recita-se na conta maior*
 Vede, ó Jesus, que são as lágrimas d'Aquela que mais Vos amou na Terra,
 E que mais Vos ama no Céu.
+
+*Recita-se por sete vezes nas contas menores...*
+Meu Jesus, ouvi os nossos rogos,
+Pelas lágrimas de Vossa Mãe Santíssima.
 
 ## Quinta Dor
 A crucificação e morte de seu Divino Filho.
@@ -88,13 +88,13 @@ Depois, sabendo Jesus que tudo estava consumado, para que se cumprisse a Escritu
 Havia ali um vaso cheio de vinagre. E eles, colocando numa vara de hissopo uma esponja embebida em vinagre, aproximaram-na de sua boca.
 E Jesus, tendo recebido o vinagre, disse: Está consumado. E, inclinando a cabeça, entregou o espírito.
 
-*Recita-se por sete vezes nas contas menores...*
-Meu Jesus, ouvi os nossos rogos,
-Pelas lágrimas de Vossa Mãe Santíssima.
-
 *Recita-se na conta maior*
 Vede, ó Jesus, que são as lágrimas d'Aquela que mais Vos amou na Terra,
 E que mais Vos ama no Céu.
+
+*Recita-se por sete vezes nas contas menores...*
+Meu Jesus, ouvi os nossos rogos,
+Pelas lágrimas de Vossa Mãe Santíssima.
 
 ## Sexta Dor
 Nossa Senhora recebe nos braços o corpo de seu Filho, em chagas e transpassado pela lança.
@@ -107,13 +107,13 @@ Porque estas coisas aconteceram para que se cumprisse a Escritura: Não quebrare
 E outra Escritura diz ainda: Olharão para aquele que transpassaram.
 Depois disto, José de Arimateia, que era discípulo de Jesus, mas oculto por medo dos judeus, pediu a Pilatos que lhe permitisse retirar o corpo de Jesus. E Pilatos o permitiu. Veio, pois, e retirou o corpo de Jesus.
 
-*Recita-se por sete vezes nas contas menores...*
-Meu Jesus, ouvi os nossos rogos,
-Pelas lágrimas de Vossa Mãe Santíssima.
-
 *Recita-se na conta maior*
 Vede, ó Jesus, que são as lágrimas d'Aquela que mais Vos amou na Terra,
 E que mais Vos ama no Céu.
+
+*Recita-se por sete vezes nas contas menores...*
+Meu Jesus, ouvi os nossos rogos,
+Pelas lágrimas de Vossa Mãe Santíssima.
 
 ## Sétima Dor
 Nossa Senhora acompanha seu Filho à sepultura.
@@ -123,13 +123,13 @@ Tomaram, pois, o corpo de Jesus e envolveram-no em lençóis com aromas, segundo
 Havia, porém, no lugar onde fora crucificado, um jardim, e no jardim um sepulcro novo, no qual ainda ninguém havia sido depositado.
 Ali, pois, por causa da Preparação dos judeus, e porque o sepulcro estava perto, depositaram Jesus.
 
-*Recita-se por sete vezes nas contas menores...*
-Meu Jesus, ouvi os nossos rogos,
-Pelas lágrimas de Vossa Mãe Santíssima.
-
 *Recita-se na conta maior*
 Vede, ó Jesus, que são as lágrimas d'Aquela que mais Vos amou na Terra,
 E que mais Vos ama no Céu.
+
+*Recita-se por sete vezes nas contas menores...*
+Meu Jesus, ouvi os nossos rogos,
+Pelas lágrimas de Vossa Mãe Santíssima.
 
 ## Conclusão
 
