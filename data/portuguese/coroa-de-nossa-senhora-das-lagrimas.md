@@ -1,8 +1,8 @@
 # Coroa de Nossa Senhora das Lágrimas
 
 ## Sinal da Cruz
-Pelo sinal da Santa Cruz, livrai-nos, Deus, Nosso Senhor, dos nossos inimigos.
-Em nome do Pai, do Filho e do Espírito Santo. Amém.
+Pelo sinal ✠ da Santa Cruz, livrai-nos, ✠ Deus, Nosso Senhor, dos nossos ✠ inimigos.
+Em nome do Pai, ✠ do Filho e do Espírito Santo. Amém.
 
 ## Oração Inicial
 Ei-nos aqui aos Vossos pés, ó dulcíssimo Jesus Crucificado, para Vos oferecer as lágrimas d'Aquela que, com tanto amor, Vos acompanhou no caminho doloroso do Calvário. Fazei, ó bom Mestre, que nós saibamos aproveitar as lições que elas nos dão, para que, na Terra, realizando a Vossa Santíssima Vontade, possamos um dia, no Céu, Vos louvar por toda a eternidade.
@@ -146,4 +146,4 @@ Por Vossa mansidão Divina, ó Jesus Manietado, salvai o mundo do erro que o ame
 
 Ó Virgem Dolorosíssima, as Vossas lágrimas derrubaram o império infernal.
 
-Em nome do Pai, do Filho e do Espírito Santo. Amém.
+Em nome do Pai, ✠ do Filho e do Espírito Santo. Amém.

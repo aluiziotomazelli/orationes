@@ -1,8 +1,8 @@
 # Corona Beatæ Mariæ Virginis Lacrimarum
 
 ## Signum Crucis
-Per signum Crucis de inimicis nostris libera nos, Deus noster.
-In nomine Patris, et Filii, et Spiritus Sancti. Amen.
+Per signum ✠ Crucis, de inimicis ✠ nostris libera nos, ✠ Deus noster.
+In nomine Patris, ✠ et Filii, et Spiritus Sancti. Amen.
 
 ## Oratio Initialis
 Ecce nos ad pedes tuos, dulcissime Jesu Crucifixe, ut tibi offeramus lacrimas Illius, quæ tanto amore te comitata est per dolorosam viam Calvariæ. Fac, Domine Jesu, ut documentis, quæ nobis præbent, proficere valeamus, quatenus, in terra sanctissimam voluntatem tuam adimplentes, aliquando in cælo te laudare possimus in æternum.
@@ -146,4 +146,4 @@ Per divinam mansuetudinem tuam, o Jesu Vincte, salva mundum ab errore qui ei imm
 
 O Virgo Dolorosissima, lacrimæ tuæ imperium infernale everterunt.
 
-In nomine Patris, et Filii, et Spiritus Sancti. Amen.
+In nomine Patris, ✠ et Filii, et Spiritus Sancti. Amen.

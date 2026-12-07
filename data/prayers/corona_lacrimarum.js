@@ -32,8 +32,8 @@ window.ORATIONES_DATA.corona_lacrimarum = {
     {
       "type": "prayer",
       "text": {
-        "la": "Per signum Crucis de inimicis nostris libera nos, Deus noster.<br>In nomine Patris, et Filii, et Spiritus Sancti. Amen.",
-        "pt": "Pelo sinal da Santa Cruz, livrai-nos, Deus, Nosso Senhor, dos nossos inimigos.<br>Em nome do Pai, do Filho e do Espírito Santo. Amém."
+        "la": "Per signum <span class=\"cross\">✠</span> Crucis, de inimicis <span class=\"cross\">✠</span> nostris libera nos, <span class=\"cross\">✠</span> Deus noster.<br>In nomine Patris, <span class=\"cross\">✠</span> et Filii, et Spiritus Sancti. Amen.",
+        "pt": "Pelo sinal <span class=\"cross\">✠</span> da Santa Cruz, livrai-nos, <span class=\"cross\">✠</span> Deus, Nosso Senhor, dos nossos <span class=\"cross\">✠</span> inimigos.<br>Em nome do Pai, <span class=\"cross\">✠</span> do Filho e do Espírito Santo. Amém."
       }
     },
     {
@@ -515,8 +515,8 @@ window.ORATIONES_DATA.corona_lacrimarum = {
     {
       "type": "prayer",
       "text": {
-        "la": "In nomine Patris, et Filii, et Spiritus Sancti. Amen.",
-        "pt": "Em nome do Pai, do Filho e do Espírito Santo. Amém."
+        "la": "In nomine Patris, <span class=\"cross\">✠</span> et Filii, et Spiritus Sancti. Amen.",
+        "pt": "Em nome do Pai, <span class=\"cross\">✠</span> do Filho e do Espírito Santo. Amém."
       }
     }
   ]
