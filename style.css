@@ -279,6 +279,25 @@ table.prayer-table td.liturgical-note-cell {
   padding: 8px 10px;
 }
 
+.diagram-details summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--rubric-color);
+  user-select: none;
+}
+
+.diagram-wrap {
+  margin-top: 10px;
+  text-align: center;
+}
+
+.diagram-wrap img {
+  max-width: 100%;
+  max-height: 65vh;
+  width: auto;
+  height: auto;
+}
+
 .rubric a, table.prayer-table a {
   color: var(--rubric-color);
   text-decoration: underline;
