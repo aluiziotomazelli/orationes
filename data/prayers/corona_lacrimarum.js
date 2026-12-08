@@ -25,8 +25,8 @@ window.ORATIONES_DATA.corona_lacrimarum = {
     {
       "type": "note",
       "text": {
-        "la": "<details class=\"diagram-details\"><summary>Schema Coronæ (grana)</summary><div class=\"diagram-wrap\"><img src=\"assets/images/corona-lacrimarum-open.png\" alt=\"Schema Coronæ Beatæ Mariæ Virginis Lacrimarum\"></div></details>",
-        "pt": "<details class=\"diagram-details\"><summary>Diagrama da Coroa (contas)</summary><div class=\"diagram-wrap\"><img src=\"assets/images/corona-lacrimarum-open.png\" alt=\"Diagrama da Coroa de Nossa Senhora das Lágrimas\"></div></details>"
+        "la": "<details class=\"diagram-details\"><summary>Schema Coronæ (grana)</summary><div class=\"diagram-wrap\"><img src=\"assets/images/corona-lacrimarum-la.png\" alt=\"Schema Coronæ Beatæ Mariæ Virginis Lacrimarum\"></div></details>",
+        "pt": "<details class=\"diagram-details\"><summary>Diagrama da Coroa (contas)</summary><div class=\"diagram-wrap\"><img src=\"assets/images/corona-lacrimarum-pt.png\" alt=\"Diagrama da Coroa de Nossa Senhora das Lágrimas\"></div></details>"
       }
     },
     {
