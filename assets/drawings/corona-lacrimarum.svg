@@ -1,6 +1,4 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!-- Created with Inkscape (http://www.inkscape.org/) -->
-
 <svg
    width="210mm"
    height="297mm"
@@ -11,7 +9,7 @@
    inkscape:export-xdpi="96"
    inkscape:export-ydpi="96"
    inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
-   sodipodi:docname="corona-lacrimarum.svg"
+   sodipodi:docname="corona-lacrimarum-open.svg"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
@@ -27,9 +25,9 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
      showgrid="false"
-     inkscape:zoom="0.19947164"
-     inkscape:cx="887.34419"
-     inkscape:cy="1105.4203"
+     inkscape:zoom="0.95357696"
+     inkscape:cx="658.04861"
+     inkscape:cy="457.75015"
      inkscape:window-width="1920"
      inkscape:window-height="1008"
      inkscape:window-x="0"
@@ -37,7 +35,19 @@
      inkscape:window-maximized="1"
      inkscape:current-layer="layer1" />
   <defs
-     id="defs2" />
+     id="defs2">
+    <inkscape:path-effect
+       effect="offset"
+       id="path-effect358"
+       is_visible="true"
+       lpeversion="1.2"
+       linejoin_type="miter"
+       unit="mm"
+       offset="9.9832003"
+       miter_limit="4"
+       attempt_force_join="false"
+       update_on_knot_move="true" />
+  </defs>
   <g
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
@@ -51,19 +61,20 @@
        style="fill:none;stroke:#808080;stroke-width:0.945165;stroke-dasharray:none"
        d="m 108.01704,208.36658 c 5.37539,-17.3309 11.62093,-33.94877 16.50897,-51.28849 5.5521,-19.69544 11.40967,-40.97918 18.80423,-61.599482 1.53784,-4.2884 3.54637,-10.96731 3.49038,-24.153483 C 146.76332,57.818956 141.72406,43.934616 133.26781,36.966952 126.74412,31.591651 113.9845,25.95919 106.12595,26.354345 78.118534,27.762656 66.204248,47.428533 64.059244,64.443466 c -1.296396,10.283473 0.260134,21.002292 3.043041,30.955132 6.106202,21.838352 12.615368,40.846412 18.750919,60.634712 5.421538,17.48547 10.987262,34.92125 16.467086,52.38667 1.05541,3.36381 3.1609,10.09328 3.1609,10.09328 0,0 1.50385,-6.8194 2.53585,-10.14668 z"
        id="path1780"
-       sodipodi:nodetypes="sssssssssacs" />
+       sodipodi:nodetypes="sssssssssacs"
+       transform="matrix(1.12 0 0 0.86 -12.660000 30.583734)" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.338298;fill-opacity:1"
        id="path476-4"
-       cx="85.731735"
-       cy="156.66272"
+       cx="83.359543"
+       cy="165.313673"
        rx="4.0147004"
        ry="4.4031572" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.202978;fill-opacity:1"
        id="path476-3-3"
-       cx="-101.94337"
-       cy="207.00525"
+       cx="-101.516574"
+       cy="208.608249"
        transform="scale(-1,1)"
        rx="2.4088202"
        ry="2.6418943" />
@@ -78,409 +89,409 @@
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.202978;fill-opacity:1"
        id="path476-3-6-0"
-       cx="-99.836975"
-       cy="200.38475"
+       cx="-99.157412"
+       cy="202.914619"
        transform="scale(-1,1)"
        rx="2.4088202"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.202978;fill-opacity:1"
        id="path476-3-6-7-6"
-       cx="-97.661156"
-       cy="193.80136"
+       cx="-96.720495"
+       cy="197.252903"
        transform="scale(-1,1)"
        rx="2.4088202"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.202978;fill-opacity:1"
        id="path476-3-6-7-5-8"
-       cx="-95.442505"
-       cy="187.18709"
+       cx="-94.235606"
+       cy="191.564631"
        transform="scale(-1,1)"
        rx="2.4088202"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.202978;fill-opacity:1"
        id="path476-3-6-7-2-9"
-       cx="-93.45134"
-       cy="180.49519"
+       cx="-92.005501"
+       cy="185.809597"
        transform="scale(-1,1)"
        rx="2.4088202"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.202978;fill-opacity:1"
        id="path476-3-6-7-1-0"
-       cx="-91.265625"
-       cy="173.93761"
+       cx="-89.557500"
+       cy="180.170078"
        transform="scale(-1,1)"
        rx="2.4088202"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.202978;fill-opacity:1"
        id="path476-3-6-7-7-3"
-       cx="-89.158821"
-       cy="167.35413"
+       cx="-87.197880"
+       cy="174.508285"
        transform="scale(-1,1)"
        rx="2.4088202"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.202978;fill-opacity:1"
        id="path476-3-3-5"
-       cx="-82.322136"
-       cy="145.82216"
+       cx="-79.540792"
+       cy="155.990791"
        transform="scale(-1,1)"
        rx="2.4088202"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.202978;fill-opacity:1"
        id="path476-3-6-0-2"
-       cx="-80.215759"
-       cy="139.20164"
+       cx="-77.181650"
+       cy="150.297144"
        transform="scale(-1,1)"
        rx="2.4088202"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.202978;fill-opacity:1"
        id="path476-3-6-7-6-2"
-       cx="-78.039932"
-       cy="132.61827"
+       cx="-74.744724"
+       cy="144.635446"
        transform="scale(-1,1)"
        rx="2.4088202"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.202978;fill-opacity:1"
        id="path476-3-6-7-5-8-3"
-       cx="-76.19873"
-       cy="125.93397"
+       cx="-72.682578"
+       cy="138.886948"
        transform="scale(-1,1)"
        rx="2.4088202"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.202978;fill-opacity:1"
        id="path476-3-6-7-2-9-1"
-       cx="-74.25531"
-       cy="119.33776"
+       cx="-70.505947"
+       cy="133.214207"
        transform="scale(-1,1)"
        rx="2.4088202"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.202978;fill-opacity:1"
        id="path476-3-6-7-1-0-9"
-       cx="-72.222015"
-       cy="112.65989"
+       cx="-68.228657"
+       cy="127.471239"
        transform="scale(-1,1)"
        rx="2.4088202"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.202978;fill-opacity:1"
        id="path476-3-6-7-7-3-1"
-       cx="-70.426788"
-       cy="105.86895"
+       cx="-66.218003"
+       cy="121.631031"
        transform="scale(-1,1)"
        rx="2.4088202"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.207409;fill-opacity:1"
        id="path476-3-3-5-8"
-       cx="-70.665581"
-       cy="45.071724"
+       cx="-66.485451"
+       cy="69.345416"
        transform="scale(-1,1)"
        rx="2.5151086"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.207409;fill-opacity:1"
        id="path476-3-9-6-9-4-3-5"
-       cx="-111.79659"
-       cy="26.807631"
+       cx="-112.552181"
+       cy="53.638296"
        transform="scale(-1,1)"
        rx="2.5151086"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.207409;fill-opacity:1"
        id="path476-3-6-0-2-6"
-       cx="-123.9269"
-       cy="30.960676"
+       cx="-126.138128"
+       cy="57.209915"
        transform="scale(-1,1)"
        rx="2.5151086"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.207409;fill-opacity:1"
        id="path476-3-6-7-6-2-1"
-       cx="-86.76889"
-       cy="30.691473"
+       cx="-84.521157"
+       cy="56.978400"
        transform="scale(-1,1)"
        rx="2.5151086"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.207409;fill-opacity:1"
        id="path476-3-6-7-5-8-3-2"
-       cx="-92.701843"
-       cy="27.818235"
+       cx="-91.166064"
+       cy="54.507416"
        transform="scale(-1,1)"
        rx="2.5151086"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.207409;fill-opacity:1"
        id="path476-3-6-7-2-9-1-6"
-       cx="-118.03468"
-       cy="28.502665"
+       cx="-119.538842"
+       cy="55.096026"
        transform="scale(-1,1)"
        rx="2.5151086"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.207409;fill-opacity:1"
        id="path476-3-6-7-1-0-9-5"
-       cx="-105.48746"
-       cy="26.259214"
+       cx="-105.485955"
+       cy="53.166658"
        transform="scale(-1,1)"
        rx="2.5151086"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.207409;fill-opacity:1"
        id="path476-3-6-7-7-3-1-4"
-       cx="-99.191757"
-       cy="26.685751"
+       cx="-98.434768"
+       cy="53.533479"
        transform="scale(-1,1)"
        rx="2.5151086"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.207409;fill-opacity:1"
        id="path476-3-9-6-9-4-3-5-9"
-       cx="-63.392033"
-       cy="71.080933"
+       cx="-58.339077"
+       cy="91.713336"
        transform="scale(-1,1)"
        rx="2.5151086"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.207409;fill-opacity:1"
        id="path476-3-6-7-5-8-3-2-9"
-       cx="-67.361061"
-       cy="51.05114"
+       cx="-62.784388"
+       cy="74.487714"
        transform="scale(-1,1)"
        rx="2.5151086"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.207409;fill-opacity:1"
        id="path476-3-6-7-1-0-9-5-4"
-       cx="-64.060867"
-       cy="64.335945"
+       cx="-59.088171"
+       cy="85.912646"
        transform="scale(-1,1)"
        rx="2.5151086"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.207409;fill-opacity:1"
        id="path476-3-9-6-9-4-3-5-9-0"
-       cx="-63.764404"
-       cy="77.941231"
+       cx="-58.756132"
+       cy="97.613192"
        transform="scale(-1,1)"
        rx="2.5151086"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.207409;fill-opacity:1"
        id="path476-3-9-6-9-4-3-5-9-8"
-       cx="-64.599525"
-       cy="84.739708"
+       cx="-59.691468"
+       cy="103.459882"
        transform="scale(-1,1)"
        rx="2.5151086"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.207409;fill-opacity:1"
        id="path476-3-6-7-7-3-1-4-5"
-       cx="-65.246574"
-       cy="57.628571"
+       cx="-60.416163"
+       cy="80.144305"
        transform="scale(-1,1)"
        rx="2.5151086"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.345681;fill-opacity:1"
        id="circle1611"
-       cx="77.461723"
-       cy="36.671432"
+       cx="74.097130"
+       cy="62.121165"
        rx="4.1918478"
        ry="4.4031572" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.338298;fill-opacity:1"
        id="circle1611-7-2"
-       cx="67.138466"
-       cy="94.997154"
+       cx="62.535082"
+       cy="112.281286"
        rx="4.0147004"
        ry="4.4031572" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.338298;fill-opacity:1"
        id="ellipse1694"
-       cx="-124.62653"
-       cy="156.66272"
+       cx="-126.921714"
+       cy="165.313673"
        rx="4.0147004"
        ry="4.4031572"
        transform="scale(-1,1)" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.202978;fill-opacity:1"
        id="ellipse1696"
-       cx="108.4149"
-       cy="207.00525"
+       cx="108.764688"
+       cy="208.608249"
        rx="2.4088202"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.202978;fill-opacity:1"
        id="ellipse1698"
-       cx="110.52129"
-       cy="200.38475"
+       cx="111.123845"
+       cy="202.914619"
        rx="2.4088202"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.202978;fill-opacity:1"
        id="ellipse1700"
-       cx="112.69711"
-       cy="193.80136"
+       cx="113.560763"
+       cy="197.252903"
        rx="2.4088202"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.202978;fill-opacity:1"
        id="ellipse1708"
-       cx="114.91578"
-       cy="187.18709"
+       cx="116.045674"
+       cy="191.564631"
        rx="2.4088202"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.202978;fill-opacity:1"
        id="ellipse1712"
-       cx="116.90693"
-       cy="180.49519"
+       cx="118.275762"
+       cy="185.809597"
        rx="2.4088202"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.202978;fill-opacity:1"
        id="ellipse1716"
-       cx="119.09266"
-       cy="173.93761"
+       cx="120.723779"
+       cy="180.170078"
        rx="2.4088202"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.202978;fill-opacity:1"
        id="ellipse1720"
-       cx="121.19945"
-       cy="167.35413"
+       cx="123.083384"
+       cy="174.508285"
        rx="2.4088202"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.202978;fill-opacity:1"
        id="ellipse1722"
-       cx="128.03613"
-       cy="145.82216"
+       cx="130.740466"
+       cy="155.990791"
        rx="2.4088202"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.202978;fill-opacity:1"
        id="ellipse1724"
-       cx="130.14252"
-       cy="139.20164"
+       cx="133.099622"
+       cy="150.297144"
        rx="2.4088202"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.202978;fill-opacity:1"
        id="ellipse1726"
-       cx="132.31834"
-       cy="132.61827"
+       cx="135.536541"
+       cy="144.635446"
        rx="2.4088202"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.202978;fill-opacity:1"
        id="ellipse1734"
-       cx="134.15955"
-       cy="125.93397"
+       cx="137.598696"
+       cy="138.886948"
        rx="2.4088202"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.202978;fill-opacity:1"
        id="ellipse1738"
-       cx="136.10297"
-       cy="119.33776"
+       cx="139.775326"
+       cy="133.214207"
        rx="2.4088202"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.202978;fill-opacity:1"
        id="ellipse1742"
-       cx="138.13626"
-       cy="112.65989"
+       cx="142.052611"
+       cy="127.471239"
        rx="2.4088202"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.202978;fill-opacity:1"
        id="ellipse1746"
-       cx="139.93149"
-       cy="105.86895"
+       cx="144.063269"
+       cy="121.631031"
        rx="2.4088202"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.207409;fill-opacity:1"
        id="circle1748"
-       cx="139.69269"
-       cy="45.071724"
+       cx="143.795813"
+       cy="69.345416"
        rx="2.5151086"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.207409;fill-opacity:1"
        id="circle1750"
-       cx="146.96625"
-       cy="71.080933"
+       cx="151.942200"
+       cy="91.713336"
        rx="2.5151086"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.207409;fill-opacity:1"
        id="circle1754"
-       cx="142.99721"
-       cy="51.05114"
+       cx="147.496875"
+       cy="74.487714"
        rx="2.5151086"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.207409;fill-opacity:1"
        id="circle1760"
-       cx="146.29741"
-       cy="64.335945"
+       cx="151.193099"
+       cy="85.912646"
        rx="2.5151086"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.207409;fill-opacity:1"
        id="circle1764"
-       cx="146.59387"
-       cy="77.941231"
+       cx="151.525134"
+       cy="97.613192"
        rx="2.5151086"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.207409;fill-opacity:1"
        id="circle1768"
-       cx="145.75876"
-       cy="84.739708"
+       cx="150.589811"
+       cy="103.459882"
        rx="2.5151086"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.207409;fill-opacity:1"
        id="circle1772"
-       cx="145.11169"
-       cy="57.628571"
+       cx="149.865093"
+       cy="80.144305"
        rx="2.5151086"
        ry="2.6418943" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.345681;fill-opacity:1"
        id="circle1774"
-       cx="-132.89656"
-       cy="36.671432"
+       cx="-136.184147"
+       cy="62.121165"
        transform="scale(-1,1)"
        rx="4.1918478"
        ry="4.4031572" />
     <ellipse
        style="fill:#fffcf0;stroke:#000000;stroke-width:0.338298;fill-opacity:1"
        id="ellipse1776"
-       cx="-143.2198"
-       cy="94.997154"
+       cx="-147.746176"
+       cy="112.281286"
        rx="4.0147004"
        ry="4.4031572"
        transform="scale(-1,1)" />
     <ellipse
        style="fill:#fffbef;stroke:#000000;stroke-width:0.338298;fill-opacity:1"
        id="ellipse1778"
-       cx="105.50231"
-       cy="217.58478"
+       cx="105.502587"
+       cy="217.706644"
        rx="4.0147004"
        ry="4.4031572" />
     <ellipse
@@ -513,5 +524,111 @@
        cy="265.92017"
        rx="8.3385191"
        ry="13.259792" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1"
+       d="m 105.30052,42.107395 c -17.810918,0.106857 -36.428975,8.717156 -45.544613,17.721509 -9.115638,9.004353 -12.845574,21.035363 -13.143002,30.767765 -0.297428,9.732401 1.687986,18.193311 5.058828,26.547151 13.929664,34.5214 39.591611,97.24329 39.591611,97.24329"
+       id="path575"
+       sodipodi:nodetypes="czzsc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1"
+       d="m 105.25254,42.103904 c 17.62024,0.228306 34.95859,8.72238 44.32568,17.112587 9.36709,8.390207 13.69368,21.227236 13.81063,31.380178 0.11695,10.152941 -1.68799,18.193311 -5.05883,26.547151 -11.04941,27.38337 -32.4244,77.91747 -40.79146,97.6447 -2.18104,5.14231 -2.06241,9.96354 -2.06241,9.96354"
+       id="path579"
+       sodipodi:nodetypes="czzssc" />
+    <path
+       style="fill:#f4eed7;stroke:#f4eed7;stroke-width:1"
+       d="m 134.80591,175.16573 -4.28758,-1.81793"
+       id="path644" />
+    <path
+       style="fill:#f4eed7;stroke:#f4eed7;stroke-width:1"
+       d="m 156.57514,122.74643 -4.28758,-1.81793"
+       id="path772"
+       inkscape:transform-center-x="2.072648"
+       inkscape:transform-center-y="-0.94016245" />
+    <path
+       style="fill:#f4eed7;stroke:#f4eed7;stroke-width:1"
+       d="m 148.17901,57.411819 -3.04425,3.524308"
+       id="path774"
+       inkscape:transform-center-x="1.530023"
+       inkscape:transform-center-y="1.6848745" />
+    <path
+       style="fill:#f4eed7;stroke:#f4eed7;stroke-width:1"
+       d="m 75.67708,48.676399 1.988301,4.211279"
+       id="path776"
+       inkscape:transform-center-x="-1.0224725"
+       inkscape:transform-center-y="2.033303" />
+    <path
+       style="fill:#f4eed7;stroke:#f4eed7;stroke-width:1"
+       d="m 48.665188,110.36195 4.432562,-1.42852"
+       id="path778"
+       inkscape:transform-center-x="-2.148199"
+       inkscape:transform-center-y="-0.7516735" />
+    <path
+       style="fill:#f4eed7;stroke:#f4eed7;stroke-width:1"
+       d="M 70.152668,163.92284 74.42736,162.0748"
+       id="path780"
+       inkscape:transform-center-x="-2.065983"
+       inkscape:transform-center-y="-0.9547235" />
+    <path
+       style="fill:#f4eed7;stroke:#f4eed7;stroke-width:1"
+       d="m 90.61342,214.10065 4.320909,-1.73724"
+       id="path782"
+       inkscape:transform-center-x="-2.0899065"
+       inkscape:transform-center-y="-0.9011535" />
+    <path
+       style="fill:#f4eed7;stroke:#f4eed7;stroke-width:1"
+       d="m 115.99691,224.33558 -4.65706,0.008"
+       id="path784"
+       inkscape:transform-center-x="2.3316767"
+       inkscape:transform-center-y="-0.1039633" />
+    <path
+       style="fill:none;stroke:#f4eed7;stroke-width:1"
+       d="m 96.303921,223.68402 -4.657033,0.008 v 24.28719 h 4.161706"
+       id="path786"
+       inkscape:transform-center-x="2.3316767"
+       inkscape:transform-center-y="-0.1039633" />
+    <text
+       xml:space="preserve"
+       style="font-size:4.9389px;font-family:'DejaVu Serif';-inkscape-font-specification:'DejaVu Serif';text-align:center;text-anchor:middle;fill:#000000;stroke:none;stroke-width:1"
+       x="119.99673"
+       y="269.2085"
+       id="text979"><tspan
+         sodipodi:role="line"
+         id="tspan977"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Liberation Serif';-inkscape-font-specification:'Liberation Serif';text-align:start;text-anchor:start;fill:#000000;stroke:none;stroke-width:1"
+         x="119.99673"
+         y="269.2085">Oratio Initialis</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:4.9389px;font-family:'DejaVu Serif';-inkscape-font-specification:'DejaVu Serif';text-align:center;text-anchor:middle;fill:#000000;stroke:none;stroke-width:1"
+       x="129.99371"
+       y="204.05978"
+       id="text1033"><tspan
+         sodipodi:role="line"
+         id="tspan1031"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Liberation Serif';-inkscape-font-specification:'Liberation Serif';text-align:start;text-anchor:start;fill:#000000;stroke:none;stroke-width:1"
+         x="129.99371"
+         y="204.05978">Primus Dolor</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:4.9389px;font-family:'DejaVu Serif';-inkscape-font-specification:'DejaVu Serif';text-align:center;text-anchor:middle;fill:#000000;stroke:none;stroke-width:1"
+       x="148.93504"
+       y="155.34473"
+       id="text1037"><tspan
+         sodipodi:role="line"
+         id="tspan1035"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Liberation Serif';-inkscape-font-specification:'Liberation Serif';text-align:start;text-anchor:start;fill:#000000;stroke:none;stroke-width:1"
+         x="148.93504"
+         y="155.34473">Secundus Dolor</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:4.9389px;font-family:'DejaVu Serif';-inkscape-font-specification:'DejaVu Serif';text-align:center;text-anchor:middle;fill:#000000;stroke:none;stroke-width:1"
+       x="166.09483"
+       y="83.802391"
+       id="text1041"><tspan
+         sodipodi:role="line"
+         id="tspan1039"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Liberation Serif';-inkscape-font-specification:'Liberation Serif';text-align:start;text-anchor:start;fill:#000000;stroke:none;stroke-width:1"
+         x="166.09483"
+         y="83.802391">Tertius Dolor</tspan></text>
   </g>
 </svg>
